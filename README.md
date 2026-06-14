@@ -1,1 +1,1 @@
-# aplikacja
+Aplikacja zarządzana przez Terraform
